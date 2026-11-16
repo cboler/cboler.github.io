@@ -1,0 +1,722 @@
+[
+  {
+    "level": 1,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 70,
+    "avgRounds": 6.1,
+    "timedOut": 15,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 70,
+    "avgRounds": 5.4,
+    "timedOut": 19,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 86.7,
+    "avgRounds": 3.8,
+    "timedOut": 8,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 76,
+    "avgRounds": 4.8,
+    "timedOut": 13,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 87.3,
+    "avgRounds": 4.8,
+    "timedOut": 12,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 91.3,
+    "avgRounds": 3.7,
+    "timedOut": 9,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 30,
+    "avgRounds": 4.9,
+    "timedOut": 11,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 35.3,
+    "avgRounds": 6,
+    "timedOut": 17,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 46.7,
+    "avgRounds": 5,
+    "timedOut": 15,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 54,
+    "avgRounds": 5.5,
+    "timedOut": 10,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 50.7,
+    "avgRounds": 5.8,
+    "timedOut": 13,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 69.3,
+    "avgRounds": 4.6,
+    "timedOut": 11,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 10.7,
+    "avgRounds": 4.4,
+    "timedOut": 11,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 18,
+    "avgRounds": 4,
+    "timedOut": 9,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 20.7,
+    "avgRounds": 4.2,
+    "timedOut": 11,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 16.7,
+    "avgRounds": 4.4,
+    "timedOut": 11,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 21.3,
+    "avgRounds": 5.1,
+    "timedOut": 13,
+    "battles": 150
+  },
+  {
+    "level": 1,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 31.3,
+    "avgRounds": 5.8,
+    "timedOut": 15,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 79.3,
+    "avgRounds": 5.2,
+    "timedOut": 14,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 80.7,
+    "avgRounds": 3.4,
+    "timedOut": 3,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 83.3,
+    "avgRounds": 3.7,
+    "timedOut": 8,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 93.3,
+    "avgRounds": 2.8,
+    "timedOut": 5,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 93.3,
+    "avgRounds": 2.8,
+    "timedOut": 3,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 94,
+    "avgRounds": 2.1,
+    "timedOut": 2,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 26.7,
+    "avgRounds": 4.6,
+    "timedOut": 10,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 36,
+    "avgRounds": 4.7,
+    "timedOut": 9,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 41.3,
+    "avgRounds": 3.7,
+    "timedOut": 5,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 51.3,
+    "avgRounds": 5.1,
+    "timedOut": 11,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 60,
+    "avgRounds": 4.1,
+    "timedOut": 6,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 68.7,
+    "avgRounds": 3.8,
+    "timedOut": 6,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 12.7,
+    "avgRounds": 4.2,
+    "timedOut": 6,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 18.7,
+    "avgRounds": 4.2,
+    "timedOut": 7,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 26,
+    "avgRounds": 4,
+    "timedOut": 4,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 28.7,
+    "avgRounds": 5,
+    "timedOut": 11,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 35.3,
+    "avgRounds": 4.8,
+    "timedOut": 8,
+    "battles": 150
+  },
+  {
+    "level": 4,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 44,
+    "avgRounds": 4.7,
+    "timedOut": 8,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 73.3,
+    "avgRounds": 3.7,
+    "timedOut": 4,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 74,
+    "avgRounds": 4.1,
+    "timedOut": 11,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 84,
+    "avgRounds": 2.9,
+    "timedOut": 3,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 91.3,
+    "avgRounds": 2.3,
+    "timedOut": 1,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 94.7,
+    "avgRounds": 2.8,
+    "timedOut": 4,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 95.3,
+    "avgRounds": 2,
+    "timedOut": 4,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 33.3,
+    "avgRounds": 4.5,
+    "timedOut": 7,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 31.3,
+    "avgRounds": 3.9,
+    "timedOut": 3,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 45.3,
+    "avgRounds": 3.5,
+    "timedOut": 3,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 60,
+    "avgRounds": 4.3,
+    "timedOut": 4,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 72,
+    "avgRounds": 3.9,
+    "timedOut": 6,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 76,
+    "avgRounds": 3.6,
+    "timedOut": 5,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 16,
+    "avgRounds": 4,
+    "timedOut": 9,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 24.7,
+    "avgRounds": 3.4,
+    "timedOut": 3,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 24.7,
+    "avgRounds": 3.1,
+    "timedOut": 1,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 36.7,
+    "avgRounds": 4.5,
+    "timedOut": 7,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 56,
+    "avgRounds": 4,
+    "timedOut": 7,
+    "battles": 150
+  },
+  {
+    "level": 8,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 53.3,
+    "avgRounds": 3.5,
+    "timedOut": 5,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 66.7,
+    "avgRounds": 3.5,
+    "timedOut": 6,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 78,
+    "avgRounds": 2.7,
+    "timedOut": 2,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "easy",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 80,
+    "avgRounds": 2.5,
+    "timedOut": 2,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 90,
+    "avgRounds": 2.8,
+    "timedOut": 6,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 92.7,
+    "avgRounds": 2.3,
+    "timedOut": 2,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "easy",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 96.7,
+    "avgRounds": 1.8,
+    "timedOut": 1,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 31.3,
+    "avgRounds": 3.7,
+    "timedOut": 2,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 32,
+    "avgRounds": 3.9,
+    "timedOut": 6,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "normal",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 46.7,
+    "avgRounds": 4.1,
+    "timedOut": 8,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 57.3,
+    "avgRounds": 3.7,
+    "timedOut": 1,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 56.7,
+    "avgRounds": 3.8,
+    "timedOut": 2,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "normal",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 72,
+    "avgRounds": 4,
+    "timedOut": 8,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 18,
+    "avgRounds": 4,
+    "timedOut": 7,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Average",
+    "winRate": 16.7,
+    "avgRounds": 3,
+    "timedOut": 1,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "hard",
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 28,
+    "avgRounds": 3.9,
+    "timedOut": 5,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 42,
+    "avgRounds": 4.2,
+    "timedOut": 10,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 48,
+    "avgRounds": 3.5,
+    "timedOut": 2,
+    "battles": 150
+  },
+  {
+    "level": 12,
+    "tier": "hard",
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 58,
+    "avgRounds": 4.2,
+    "timedOut": 4,
+    "battles": 150
+  }
+]

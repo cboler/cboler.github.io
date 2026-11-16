@@ -12,7 +12,7 @@ I keep starting things. Some of them get a blog post, and some of them just quie
 
 It's a **directory**, and I'll keep it current. When I ship something new, or something changes status, this page gets edited instead of a new post being written. The entries are short on purpose, and the **Status** line on each one is meant to be honest about how finished it is.
 
-*Last updated: November 6, 2026.*
+*Last updated: November 15, 2026.*
 
 Everything here runs in the browser. Most are installable PWAs that keep working offline, and none of them need an account.
 
@@ -50,11 +50,11 @@ A fantasy tactical tower defense game inspired by *Final Fantasy: Crystal Defend
 
 ### Lanes
 
-[**Try it**](https://cboler.github.io/Lanes/) · [Source](https://github.com/cboler/Lanes)
+[**Try it**](https://cboler.github.io/Lanes/) · [Source](https://github.com/cboler/Lanes) · [The post]({% post_url 2026-11-15-lanes-simulations %})
 
-A lane-based tactical RPG inspired by *Grand Kingdom*. Units fight across three lanes, spend separate **Move** and **Action** gauges, and follow a rock-paper-scissors triangle of melee, ranged, and magic. There are six classes, and some abilities reach across lanes or hit a whole lane (friendly fire included, so be careful with Meteor). You can build a squad, give your defenders written orders for their first four turns, and practice against them. Battles play out on a Three.js stage with rigged 3D characters, and there is controller support.
+A lane-based tactical RPG inspired by *Grand Kingdom*. Units fight across three lanes, spend separate **Move** and **Action** gauges, and follow a rock-paper-scissors triangle of melee, ranged, and magic, with timing bars on every attack. You hire and level a roster of mercenaries across six classes, build bonds between them, equip them from the armoury, and take contracts from the guild. A ten-mission story crosses three regions on an overworld board, with siege engines, barricades, and traps along the way. Battles play out on a Three.js stage with rigged 3D characters, and there is controller support. Its balance is tuned with a battle simulator that plays thousands of games headless.
 
-**Status:** a local prototype. There are no accounts, no online battles, and no hiring or progression yet. Combat, squad building, defense orders, and the mercenary roster are what's there now.
+**Status:** playable single-player, with a full campaign, progression, and gear. Achievements are next. There are no accounts or online battles yet.
 
 ### Attrition
 

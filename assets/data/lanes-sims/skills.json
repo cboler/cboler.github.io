@@ -1,0 +1,224 @@
+[
+  {
+    "skill": "shield_bash",
+    "uses": 152642,
+    "damagePerUse": 15,
+    "kills": 9007
+  },
+  {
+    "skill": "bulwark",
+    "uses": 76418,
+    "damagePerUse": 0,
+    "kills": 0
+  },
+  {
+    "skill": "piercing_lunge",
+    "uses": 59783,
+    "damagePerUse": 64,
+    "kills": 7679
+  },
+  {
+    "skill": "holy_smite",
+    "uses": 52805,
+    "damagePerUse": 43,
+    "kills": 10265
+  },
+  {
+    "skill": "piercing_arrow",
+    "uses": 50108,
+    "damagePerUse": 53,
+    "kills": 6241
+  },
+  {
+    "skill": "mend",
+    "uses": 48093,
+    "damagePerUse": 0,
+    "kills": 0
+  },
+  {
+    "skill": "snipe",
+    "uses": 41098,
+    "damagePerUse": 63,
+    "kills": 7165
+  },
+  {
+    "skill": "thrust",
+    "uses": 38518,
+    "damagePerUse": 34,
+    "kills": 11377
+  },
+  {
+    "skill": "fire_bolt",
+    "uses": 28374,
+    "damagePerUse": 53,
+    "kills": 12073
+  },
+  {
+    "skill": "quick_fire",
+    "uses": 25224,
+    "damagePerUse": 41,
+    "kills": 8167
+  },
+  {
+    "skill": "quick_shot",
+    "uses": 23289,
+    "damagePerUse": 35,
+    "kills": 6987
+  },
+  {
+    "skill": "impale",
+    "uses": 16394,
+    "damagePerUse": 115,
+    "kills": 2897
+  },
+  {
+    "skill": "battle_trance",
+    "uses": 16123,
+    "damagePerUse": 0,
+    "kills": 0
+  },
+  {
+    "skill": "crushing_blow",
+    "uses": 12574,
+    "damagePerUse": 67,
+    "kills": 1087
+  },
+  {
+    "skill": "rally",
+    "uses": 9516,
+    "damagePerUse": 0,
+    "kills": 0
+  },
+  {
+    "skill": "shield_charge",
+    "uses": 9179,
+    "damagePerUse": 37,
+    "kills": 410
+  },
+  {
+    "skill": "judgement",
+    "uses": 8008,
+    "damagePerUse": 95,
+    "kills": 1186
+  },
+  {
+    "skill": "thunderstorm",
+    "uses": 6068,
+    "damagePerUse": 213,
+    "kills": 1973
+  },
+  {
+    "skill": "pinning_shot",
+    "uses": 5420,
+    "damagePerUse": 17,
+    "kills": 52
+  },
+  {
+    "skill": "meteor",
+    "uses": 4880,
+    "damagePerUse": 465,
+    "kills": 3359
+  },
+  {
+    "skill": "scatter_shot",
+    "uses": 4719,
+    "damagePerUse": 92,
+    "kills": 1063
+  },
+  {
+    "skill": "poison_arrow",
+    "uses": 4440,
+    "damagePerUse": 26,
+    "kills": 0
+  },
+  {
+    "skill": "arrow_storm",
+    "uses": 4109,
+    "damagePerUse": 102,
+    "kills": 189
+  },
+  {
+    "skill": "skewer",
+    "uses": 4038,
+    "damagePerUse": 128,
+    "kills": 1128
+  },
+  {
+    "skill": "inferno",
+    "uses": 3971,
+    "damagePerUse": 106,
+    "kills": 1661
+  },
+  {
+    "skill": "volley",
+    "uses": 3963,
+    "damagePerUse": 33,
+    "kills": 354
+  },
+  {
+    "skill": "catapult_stone",
+    "uses": 3776,
+    "damagePerUse": 97,
+    "kills": 3163
+  },
+  {
+    "skill": "frost_lance",
+    "uses": 3702,
+    "damagePerUse": 95,
+    "kills": 279
+  },
+  {
+    "skill": "sanctuary",
+    "uses": 3371,
+    "damagePerUse": 0,
+    "kills": 0
+  },
+  {
+    "skill": "ballista_bolt",
+    "uses": 2954,
+    "damagePerUse": 120,
+    "kills": 855
+  },
+  {
+    "skill": "provoke",
+    "uses": 2805,
+    "damagePerUse": 7,
+    "kills": 122
+  },
+  {
+    "skill": "explosive_shot",
+    "uses": 2195,
+    "damagePerUse": 73,
+    "kills": 409
+  },
+  {
+    "skill": "hex",
+    "uses": 2074,
+    "damagePerUse": 38,
+    "kills": 93
+  },
+  {
+    "skill": "flashbang",
+    "uses": 1962,
+    "damagePerUse": 10,
+    "kills": 49
+  },
+  {
+    "skill": "sparkcoil_shock",
+    "uses": 1082,
+    "damagePerUse": 70,
+    "kills": 50
+  },
+  {
+    "skill": "armor_piercer",
+    "uses": 1073,
+    "damagePerUse": 71,
+    "kills": 83
+  },
+  {
+    "skill": "whirlwind",
+    "uses": 867,
+    "damagePerUse": 85,
+    "kills": 157
+  }
+]

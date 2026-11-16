@@ -1,0 +1,18 @@
+[
+  {
+    "percentile": 50,
+    "damage": 141
+  },
+  {
+    "percentile": 75,
+    "damage": 165
+  },
+  {
+    "percentile": 90,
+    "damage": 194
+  },
+  {
+    "percentile": 99,
+    "damage": 252
+  }
+]

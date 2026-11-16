@@ -1,0 +1,79 @@
+[
+  {
+    "achievement": "Flawless",
+    "rule": "Win without losing anyone",
+    "Novice": 18.1,
+    "Average": 21.6,
+    "Expert": 26.9
+  },
+  {
+    "achievement": "Last One Standing",
+    "rule": "Win with one mercenary left",
+    "Novice": 3.7,
+    "Average": 4.2,
+    "Expert": 5
+  },
+  {
+    "achievement": "Blitz",
+    "rule": "Win within 2 rounds",
+    "Novice": 24.2,
+    "Average": 30,
+    "Expert": 37.7
+  },
+  {
+    "achievement": "Nail-Biter",
+    "rule": "Win with under 25% of your strength left",
+    "Novice": 5.4,
+    "Average": 6.2,
+    "Expert": 7.4
+  },
+  {
+    "achievement": "Hold the Field",
+    "rule": "Win when time runs out",
+    "Novice": 2.6,
+    "Average": 2.3,
+    "Expert": 2
+  },
+  {
+    "achievement": "Shield Wall",
+    "rule": "Your shields block 60+ damage in one battle",
+    "Novice": 27.7,
+    "Average": 25.6,
+    "Expert": 22.6
+  },
+  {
+    "achievement": "Sheltered",
+    "rule": "A guarding Fighter covers allies twice in one battle",
+    "Novice": 2.8,
+    "Average": 2.7,
+    "Expert": 2.3
+  },
+  {
+    "achievement": "Sharpshooter",
+    "rule": "3 critical shots in one battle",
+    "Novice": 1.2,
+    "Average": 8.3,
+    "Expert": 30.9
+  },
+  {
+    "achievement": "Just Right",
+    "rule": "3 Just Cancels in one battle",
+    "Novice": 3.4,
+    "Average": 12.1,
+    "Expert": 31.9
+  },
+  {
+    "achievement": "Reaper",
+    "rule": "One mercenary fells 3 enemies in one battle",
+    "Novice": 11.7,
+    "Average": 13.6,
+    "Expert": 16.5
+  },
+  {
+    "achievement": "Heavy Hitter",
+    "rule": "One blow of 150+ damage",
+    "Novice": 37.3,
+    "Average": 41.1,
+    "Expert": 45.7
+  }
+]

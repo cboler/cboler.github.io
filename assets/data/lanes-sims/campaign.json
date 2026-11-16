@@ -1,0 +1,602 @@
+[
+  {
+    "step": 1,
+    "mission": "Wolves on the North Road",
+    "level": 1,
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 89.3,
+    "avgRounds": 4.8,
+    "battles": 150
+  },
+  {
+    "step": 1,
+    "mission": "Wolves on the North Road",
+    "level": 1,
+    "gear": "none",
+    "player": "Average",
+    "winRate": 92,
+    "avgRounds": 5.3,
+    "battles": 150
+  },
+  {
+    "step": 1,
+    "mission": "Wolves on the North Road",
+    "level": 1,
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 92.7,
+    "avgRounds": 4.7,
+    "battles": 150
+  },
+  {
+    "step": 1,
+    "mission": "Wolves on the North Road",
+    "level": 1,
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 96,
+    "avgRounds": 3.7,
+    "battles": 150
+  },
+  {
+    "step": 1,
+    "mission": "Wolves on the North Road",
+    "level": 1,
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 97.3,
+    "avgRounds": 3.2,
+    "battles": 150
+  },
+  {
+    "step": 1,
+    "mission": "Wolves on the North Road",
+    "level": 1,
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 96.7,
+    "avgRounds": 2.9,
+    "battles": 150
+  },
+  {
+    "step": 2,
+    "mission": "Spikes at the Ford",
+    "level": 2,
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 91.3,
+    "avgRounds": 3.5,
+    "battles": 150
+  },
+  {
+    "step": 2,
+    "mission": "Spikes at the Ford",
+    "level": 2,
+    "gear": "none",
+    "player": "Average",
+    "winRate": 88,
+    "avgRounds": 3.6,
+    "battles": 150
+  },
+  {
+    "step": 2,
+    "mission": "Spikes at the Ford",
+    "level": 2,
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 90,
+    "avgRounds": 3.8,
+    "battles": 150
+  },
+  {
+    "step": 2,
+    "mission": "Spikes at the Ford",
+    "level": 2,
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 94,
+    "avgRounds": 3.2,
+    "battles": 150
+  },
+  {
+    "step": 2,
+    "mission": "Spikes at the Ford",
+    "level": 2,
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 96,
+    "avgRounds": 2.8,
+    "battles": 150
+  },
+  {
+    "step": 2,
+    "mission": "Spikes at the Ford",
+    "level": 2,
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 96,
+    "avgRounds": 2.8,
+    "battles": 150
+  },
+  {
+    "step": 3,
+    "mission": "The Gate at Thorn Keep",
+    "level": 3,
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 40,
+    "avgRounds": 3.9,
+    "battles": 150
+  },
+  {
+    "step": 3,
+    "mission": "The Gate at Thorn Keep",
+    "level": 3,
+    "gear": "none",
+    "player": "Average",
+    "winRate": 51.3,
+    "avgRounds": 3.3,
+    "battles": 150
+  },
+  {
+    "step": 3,
+    "mission": "The Gate at Thorn Keep",
+    "level": 3,
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 55.3,
+    "avgRounds": 3.9,
+    "battles": 150
+  },
+  {
+    "step": 3,
+    "mission": "The Gate at Thorn Keep",
+    "level": 3,
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 60,
+    "avgRounds": 3.3,
+    "battles": 150
+  },
+  {
+    "step": 3,
+    "mission": "The Gate at Thorn Keep",
+    "level": 3,
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 70.7,
+    "avgRounds": 3.3,
+    "battles": 150
+  },
+  {
+    "step": 3,
+    "mission": "The Gate at Thorn Keep",
+    "level": 3,
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 72,
+    "avgRounds": 3,
+    "battles": 150
+  },
+  {
+    "step": 4,
+    "mission": "The Grey Wolf",
+    "level": 4,
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 21.3,
+    "avgRounds": 6.2,
+    "battles": 150
+  },
+  {
+    "step": 4,
+    "mission": "The Grey Wolf",
+    "level": 4,
+    "gear": "none",
+    "player": "Average",
+    "winRate": 28,
+    "avgRounds": 4.8,
+    "battles": 150
+  },
+  {
+    "step": 4,
+    "mission": "The Grey Wolf",
+    "level": 4,
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 30,
+    "avgRounds": 3.5,
+    "battles": 150
+  },
+  {
+    "step": 4,
+    "mission": "The Grey Wolf",
+    "level": 4,
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 40,
+    "avgRounds": 7.9,
+    "battles": 150
+  },
+  {
+    "step": 4,
+    "mission": "The Grey Wolf",
+    "level": 4,
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 53.3,
+    "avgRounds": 5.8,
+    "battles": 150
+  },
+  {
+    "step": 4,
+    "mission": "The Grey Wolf",
+    "level": 4,
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 64.7,
+    "avgRounds": 6.6,
+    "battles": 150
+  },
+  {
+    "step": 5,
+    "mission": "The Seal on the Crates",
+    "level": 5,
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 21.3,
+    "avgRounds": 3.8,
+    "battles": 150
+  },
+  {
+    "step": 5,
+    "mission": "The Seal on the Crates",
+    "level": 5,
+    "gear": "none",
+    "player": "Average",
+    "winRate": 34,
+    "avgRounds": 4.2,
+    "battles": 150
+  },
+  {
+    "step": 5,
+    "mission": "The Seal on the Crates",
+    "level": 5,
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 43.3,
+    "avgRounds": 3.7,
+    "battles": 150
+  },
+  {
+    "step": 5,
+    "mission": "The Seal on the Crates",
+    "level": 5,
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 38,
+    "avgRounds": 4,
+    "battles": 150
+  },
+  {
+    "step": 5,
+    "mission": "The Seal on the Crates",
+    "level": 5,
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 56,
+    "avgRounds": 4.4,
+    "battles": 150
+  },
+  {
+    "step": 5,
+    "mission": "The Seal on the Crates",
+    "level": 5,
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 60,
+    "avgRounds": 4.1,
+    "battles": 150
+  },
+  {
+    "step": 6,
+    "mission": "The Dark Lighthouse",
+    "level": 6,
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 28.7,
+    "avgRounds": 4.2,
+    "battles": 150
+  },
+  {
+    "step": 6,
+    "mission": "The Dark Lighthouse",
+    "level": 6,
+    "gear": "none",
+    "player": "Average",
+    "winRate": 46.7,
+    "avgRounds": 3.3,
+    "battles": 150
+  },
+  {
+    "step": 6,
+    "mission": "The Dark Lighthouse",
+    "level": 6,
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 48.7,
+    "avgRounds": 3.3,
+    "battles": 150
+  },
+  {
+    "step": 6,
+    "mission": "The Dark Lighthouse",
+    "level": 6,
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 46.7,
+    "avgRounds": 3.4,
+    "battles": 150
+  },
+  {
+    "step": 6,
+    "mission": "The Dark Lighthouse",
+    "level": 6,
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 51.3,
+    "avgRounds": 3.7,
+    "battles": 150
+  },
+  {
+    "step": 6,
+    "mission": "The Dark Lighthouse",
+    "level": 6,
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 59.3,
+    "avgRounds": 2.6,
+    "battles": 150
+  },
+  {
+    "step": 7,
+    "mission": "Storming Saltmere Fort",
+    "level": 7,
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 23.3,
+    "avgRounds": 4.3,
+    "battles": 150
+  },
+  {
+    "step": 7,
+    "mission": "Storming Saltmere Fort",
+    "level": 7,
+    "gear": "none",
+    "player": "Average",
+    "winRate": 28,
+    "avgRounds": 3.9,
+    "battles": 150
+  },
+  {
+    "step": 7,
+    "mission": "Storming Saltmere Fort",
+    "level": 7,
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 44,
+    "avgRounds": 3.4,
+    "battles": 150
+  },
+  {
+    "step": 7,
+    "mission": "Storming Saltmere Fort",
+    "level": 7,
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 44.7,
+    "avgRounds": 4.4,
+    "battles": 150
+  },
+  {
+    "step": 7,
+    "mission": "Storming Saltmere Fort",
+    "level": 7,
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 54.7,
+    "avgRounds": 4.1,
+    "battles": 150
+  },
+  {
+    "step": 7,
+    "mission": "Storming Saltmere Fort",
+    "level": 7,
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 60,
+    "avgRounds": 3.3,
+    "battles": 150
+  },
+  {
+    "step": 8,
+    "mission": "Through the Siege Lines",
+    "level": 8,
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 10.7,
+    "avgRounds": 2.7,
+    "battles": 150
+  },
+  {
+    "step": 8,
+    "mission": "Through the Siege Lines",
+    "level": 8,
+    "gear": "none",
+    "player": "Average",
+    "winRate": 14,
+    "avgRounds": 2.9,
+    "battles": 150
+  },
+  {
+    "step": 8,
+    "mission": "Through the Siege Lines",
+    "level": 8,
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 18,
+    "avgRounds": 3.7,
+    "battles": 150
+  },
+  {
+    "step": 8,
+    "mission": "Through the Siege Lines",
+    "level": 8,
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 41.3,
+    "avgRounds": 4,
+    "battles": 150
+  },
+  {
+    "step": 8,
+    "mission": "Through the Siege Lines",
+    "level": 8,
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 46.7,
+    "avgRounds": 3.7,
+    "battles": 150
+  },
+  {
+    "step": 8,
+    "mission": "Through the Siege Lines",
+    "level": 8,
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 66,
+    "avgRounds": 3.4,
+    "battles": 150
+  },
+  {
+    "step": 9,
+    "mission": "Hold the Walls",
+    "level": 9,
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 20,
+    "avgRounds": 3.6,
+    "battles": 150
+  },
+  {
+    "step": 9,
+    "mission": "Hold the Walls",
+    "level": 9,
+    "gear": "none",
+    "player": "Average",
+    "winRate": 22,
+    "avgRounds": 3.2,
+    "battles": 150
+  },
+  {
+    "step": 9,
+    "mission": "Hold the Walls",
+    "level": 9,
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 26,
+    "avgRounds": 3.7,
+    "battles": 150
+  },
+  {
+    "step": 9,
+    "mission": "Hold the Walls",
+    "level": 9,
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 42,
+    "avgRounds": 4.6,
+    "battles": 150
+  },
+  {
+    "step": 9,
+    "mission": "Hold the Walls",
+    "level": 9,
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 45.3,
+    "avgRounds": 3.8,
+    "battles": 150
+  },
+  {
+    "step": 9,
+    "mission": "Hold the Walls",
+    "level": 9,
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 56,
+    "avgRounds": 3.4,
+    "battles": 150
+  },
+  {
+    "step": 10,
+    "mission": "The Iron Lady",
+    "level": 10,
+    "gear": "none",
+    "player": "Novice",
+    "winRate": 18,
+    "avgRounds": 2.8,
+    "battles": 150
+  },
+  {
+    "step": 10,
+    "mission": "The Iron Lady",
+    "level": 10,
+    "gear": "none",
+    "player": "Average",
+    "winRate": 21.3,
+    "avgRounds": 2.5,
+    "battles": 150
+  },
+  {
+    "step": 10,
+    "mission": "The Iron Lady",
+    "level": 10,
+    "gear": "none",
+    "player": "Expert",
+    "winRate": 36,
+    "avgRounds": 2.5,
+    "battles": 150
+  },
+  {
+    "step": 10,
+    "mission": "The Iron Lady",
+    "level": 10,
+    "gear": "armoury",
+    "player": "Novice",
+    "winRate": 31.3,
+    "avgRounds": 2.8,
+    "battles": 150
+  },
+  {
+    "step": 10,
+    "mission": "The Iron Lady",
+    "level": 10,
+    "gear": "armoury",
+    "player": "Average",
+    "winRate": 37.3,
+    "avgRounds": 2.6,
+    "battles": 150
+  },
+  {
+    "step": 10,
+    "mission": "The Iron Lady",
+    "level": 10,
+    "gear": "armoury",
+    "player": "Expert",
+    "winRate": 54,
+    "avgRounds": 2.6,
+    "battles": 150
+  }
+]

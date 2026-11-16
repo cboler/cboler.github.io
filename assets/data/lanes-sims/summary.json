@@ -1,0 +1,57 @@
+[
+  {
+    "metric": "battles",
+    "label": "Battles simulated",
+    "value": 22050
+  },
+  {
+    "metric": "seconds",
+    "label": "Run time (s)",
+    "value": 61.3
+  },
+  {
+    "metric": "perCell",
+    "label": "Battles per cell",
+    "value": 150
+  },
+  {
+    "metric": "seed",
+    "label": "Seed",
+    "value": 1
+  },
+  {
+    "metric": "mirrorWins",
+    "label": "Mirror matches won by the player side (%)",
+    "value": 44.3
+  },
+  {
+    "metric": "mirrorBattles",
+    "label": "Mirror matches",
+    "value": 750
+  },
+  {
+    "metric": "firstMoverWins",
+    "label": "Battles won by the side that moved first (%)",
+    "value": 54.2
+  },
+  {
+    "metric": "randomBattles",
+    "label": "Random 4v4 battles",
+    "value": 1500
+  },
+  {
+    "metric": "avgRounds",
+    "label": "Average rounds (random 4v4)",
+    "value": 5
+  },
+  {
+    "metric": "timedOut",
+    "label": "Random 4v4 decided on time (%)",
+    "value": 6.7
+  },
+  {
+    "metric": "stalls",
+    "label": "Battles that never ended",
+    "value": 0
+  }
+]

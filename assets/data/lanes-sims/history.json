@@ -1,0 +1,119 @@
+{
+  "about": "Before-and-after figures from earlier Lanes simulator runs (October 25-26, 2026). The latest run is in the other files in this folder.",
+  "turnOrder": {
+    "source": "npm run sim, seed 1, 40 battles per cell, before and after the tie-break fix",
+    "mirrorPlayerWinsBefore": 70,
+    "mirrorPlayerWinsAfter": [
+      50,
+      45,
+      50
+    ],
+    "mirrorSeedsAfter": [
+      1,
+      2,
+      3
+    ],
+    "neverEndedBefore": {
+      "battles": 200,
+      "stalled": 10
+    }
+  },
+  "classesBeforeHpBuff": {
+    "source": "npm run sim, seed 1, 60 battles per cell, fair turns, before the HP buff",
+    "squadWinRate": {
+      "Archer": 66,
+      "Cleric": 47,
+      "Fighter": 48,
+      "Gunner": 48,
+      "Lancer": 50,
+      "Witch": 49
+    },
+    "firstMoverWins": 71,
+    "avgRounds": 3.7
+  },
+  "archerProbes": {
+    "source": "random 4v4 class troops, 1,500 battles per variant, seed 5",
+    "archerSquadWinRate": {
+      "as shipped": 65,
+      "Archer speed 75 -> 58": 46,
+      "Piercing Arrow loses its cross-lane reach": 61,
+      "Archer attack 75 -> 60": 52,
+      "every other class +12 speed": 51
+    },
+    "lancerWithOthersFaster": 53
+  },
+  "hpProbes": {
+    "source": "random 4v4 class troops, 2,000 battles per variant, seed 9",
+    "rows": [
+      {
+        "variant": "as shipped",
+        "archer": 63,
+        "firstMover": 67,
+        "rounds": 3.4
+      },
+      {
+        "variant": "others +25% HP",
+        "archer": 56,
+        "firstMover": 58,
+        "rounds": 4.1
+      },
+      {
+        "variant": "others +40% HP",
+        "archer": 51,
+        "firstMover": 51,
+        "rounds": 4.6
+      },
+      {
+        "variant": "everyone +40% HP",
+        "archer": 53,
+        "firstMover": 53,
+        "rounds": 4.6
+      },
+      {
+        "variant": "others +10 attack",
+        "archer": 62,
+        "firstMover": 66,
+        "rounds": 2.5
+      }
+    ]
+  },
+  "storyCurve": {
+    "source": "average timing, armoury gear, squad at the mission level; 400 battles per mission before, 600 after",
+    "missions": [
+      "Wolves on the North Road",
+      "Spikes at the Ford",
+      "The Gate at Thorn Keep",
+      "The Grey Wolf",
+      "The Seal on the Crates",
+      "The Dark Lighthouse",
+      "Storming Saltmere Fort",
+      "Through the Siege Lines",
+      "Hold the Walls",
+      "The Iron Lady"
+    ],
+    "before": [
+      96,
+      96,
+      67,
+      54,
+      29,
+      55,
+      37,
+      72,
+      65,
+      86
+    ],
+    "after": [
+      96,
+      96,
+      68,
+      52,
+      57,
+      54,
+      48,
+      47,
+      45,
+      42
+    ]
+  }
+}

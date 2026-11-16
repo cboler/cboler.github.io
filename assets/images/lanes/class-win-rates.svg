@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 398" width="100%" role="img" aria-labelledby="t d" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Squad win rate by class, before and after the HP buff</title>
+<desc id="d">Random 4v4 battles. Before the buff, squads with an Archer won 66 percent and every other class 47 to 50 percent. After it, every class is between 48 and 53 percent.</desc>
+<rect x="90" y="10" width="12" height="12" rx="2" fill="#586e75"/><text x="108" y="20" fill="#93a1a1" font-size="13">Before the HP buff</text>
+<rect x="260" y="10" width="12" height="12" rx="2" fill="#268bd2"/><text x="278" y="20" fill="#93a1a1" font-size="13">After</text>
+<line x1="90.0" x2="90.0" y1="38" y2="372" stroke="#073642"/>
+<text x="90.0" y="388" fill="#586e75" font-size="12" text-anchor="middle">0%</text>
+<line x1="265.0" x2="265.0" y1="38" y2="372" stroke="#073642"/>
+<text x="265.0" y="388" fill="#586e75" font-size="12" text-anchor="middle">25%</text>
+<line x1="440.0" x2="440.0" y1="38" y2="372" stroke="#073642"/>
+<text x="440.0" y="388" fill="#586e75" font-size="12" text-anchor="middle">50%</text>
+<text x="80" y="64.0" fill="#93a1a1" font-size="13" text-anchor="end">Archer</text>
+<rect x="90" y="44" width="462.0" height="14" rx="3" fill="#cb4b16"/>
+<text x="558.0" y="55" fill="#93a1a1" font-size="12">66%</text>
+<rect x="90" y="62" width="364.7" height="14" rx="3" fill="#268bd2"/>
+<text x="460.7" y="73" fill="#93a1a1" font-size="12">52%</text>
+<text x="80" y="118.0" fill="#93a1a1" font-size="13" text-anchor="end">Lancer</text>
+<rect x="90" y="98" width="350.0" height="14" rx="3" fill="#586e75"/>
+<text x="446.0" y="109" fill="#93a1a1" font-size="12">50%</text>
+<rect x="90" y="116" width="343.7" height="14" rx="3" fill="#268bd2"/>
+<text x="439.7" y="127" fill="#93a1a1" font-size="12">49%</text>
+<text x="80" y="172.0" fill="#93a1a1" font-size="13" text-anchor="end">Witch</text>
+<rect x="90" y="152" width="343.0" height="14" rx="3" fill="#586e75"/>
+<text x="439.0" y="163" fill="#93a1a1" font-size="12">49%</text>
+<rect x="90" y="170" width="369.6" height="14" rx="3" fill="#268bd2"/>
+<text x="465.6" y="181" fill="#93a1a1" font-size="12">53%</text>
+<text x="80" y="226.0" fill="#93a1a1" font-size="13" text-anchor="end">Fighter</text>
+<rect x="90" y="206" width="336.0" height="14" rx="3" fill="#586e75"/>
+<text x="432.0" y="217" fill="#93a1a1" font-size="12">48%</text>
+<rect x="90" y="224" width="354.2" height="14" rx="3" fill="#268bd2"/>
+<text x="450.2" y="235" fill="#93a1a1" font-size="12">51%</text>
+<text x="80" y="280.0" fill="#93a1a1" font-size="13" text-anchor="end">Gunner</text>
+<rect x="90" y="260" width="336.0" height="14" rx="3" fill="#586e75"/>
+<text x="432.0" y="271" fill="#93a1a1" font-size="12">48%</text>
+<rect x="90" y="278" width="334.6" height="14" rx="3" fill="#268bd2"/>
+<text x="430.6" y="289" fill="#93a1a1" font-size="12">48%</text>
+<text x="80" y="334.0" fill="#93a1a1" font-size="13" text-anchor="end">Cleric</text>
+<rect x="90" y="314" width="329.0" height="14" rx="3" fill="#586e75"/>
+<text x="425.0" y="325" fill="#93a1a1" font-size="12">47%</text>
+<rect x="90" y="332" width="347.2" height="14" rx="3" fill="#268bd2"/>
+<text x="443.2" y="343" fill="#93a1a1" font-size="12">50%</text>
+<line x1="440.0" x2="440.0" y1="38" y2="372" stroke="#93a1a1" stroke-dasharray="4 3" opacity="0.6"/>
+</svg>

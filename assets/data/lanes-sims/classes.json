@@ -1,0 +1,44 @@
+[
+  {
+    "class": "Archer",
+    "squadWinRate": 52.1,
+    "squads": 1264,
+    "damageYours": 191,
+    "damageEnemy": 204
+  },
+  {
+    "class": "Cleric",
+    "squadWinRate": 49.6,
+    "squads": 1249,
+    "damageYours": 132,
+    "damageEnemy": 153
+  },
+  {
+    "class": "Fighter",
+    "squadWinRate": 50.6,
+    "squads": 2164,
+    "damageYours": 88,
+    "damageEnemy": 75
+  },
+  {
+    "class": "Gunner",
+    "squadWinRate": 47.8,
+    "squads": 1244,
+    "damageYours": 184,
+    "damageEnemy": 198
+  },
+  {
+    "class": "Lancer",
+    "squadWinRate": 49.1,
+    "squads": 2125,
+    "damageYours": 207,
+    "damageEnemy": 172
+  },
+  {
+    "class": "Witch",
+    "squadWinRate": 52.8,
+    "squads": 1247,
+    "damageYours": 227,
+    "damageEnemy": 301
+  }
+]
